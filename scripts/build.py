@@ -49,6 +49,11 @@ def validate(data, root=ROOT):
             validate_url(project["site"]["url"])
             if not project["site"]["detail"]:
                 raise ValueError(f"Site type and host required: {slug}")
+            if "app" in project["site"]:
+                app = project["site"]["app"]
+                validate_url(app["url"])
+                if not app["label"].strip() or not project["site"].get("label", "").strip():
+                    raise ValueError(f"Label both the app and project page: {slug}")
         if "image" in project:
             image = project["image"]
             if ("path" in image) == ("url" in image):
@@ -95,7 +100,7 @@ def render_card(project):
     description = f'<p class="card-description">{escape(p["description"])}</p>'
     # A card picture is a shortcut to the live site, or to source when no site exists.
     destination = p["site"]["url"] if "site" in p else p["repository"]["url"]
-    destination_type = "Live Site" if "site" in p else "GitHub Repository"
+    destination_type = p["site"].get("label", "Live Site") if "site" in p else "GitHub Repository"
     media_link = (f'<a class="project-media-link" href="{escape(destination)}" '
                   f'aria-label="{escape(p["title"])} — {destination_type}">')
     if "image" in p:
@@ -107,8 +112,15 @@ def render_card(project):
         media = (f'{media_link}<div class="image-placeholder" aria-label="No project image available">'
                  f'<span>{escape(p.get("placeholder", p["title"]))}</span><small>{escape(p.get("placeholderDetail", "Repository and source code"))}</small></div></a>')
     note = f'<p class="card-note">{escape(p["note"])}</p>' if p.get("note") else ""
-    live = (f'<a class="live-link" href="{escape(p["site"]["url"])}" aria-label="{escape(p["title"])} — Live Site">'
-            'Live Site <span aria-hidden="true">↗</span></a>') if "site" in p else ""
+    live = ""
+    if "site" in p:
+        site = p["site"]
+        links = [site["app"], site] if "app" in site else [site]
+        for i, link in enumerate(links):
+            label = escape(link.get("label", "Live Site"))
+            css = ' class="live-link"' if i == 0 else ''
+            live += (f'<a{css} href="{escape(link["url"])}" aria-label="{escape(p["title"])} — {label}">'
+                     f'{label} <span aria-hidden="true">↗</span></a>')
     detail = f'<p class="site-detail">{escape(p["site"]["detail"])}</p>' if "site" in p else ""
     return (f'<article class="project-card" {attrs}>{media}<div class="card-body">{kind}{title}{description}{note}'
             f'<p class="card-tech">{escape(p["technology"])}</p><div class="card-links">{live}{repo}</div>{detail}</div></article>')

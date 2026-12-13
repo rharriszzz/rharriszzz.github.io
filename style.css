@@ -63,6 +63,7 @@ figcaption { padding: 8px 15px; font-size: 10px; line-height: 1.4; color: var(--
 .card-links { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
 .card-links a { font-size: 12px; font-weight: 650; padding-block: 10px; }
 .card-links .live-link { padding: 10px 14px; background: var(--accent); color: white; border-radius: 4px; text-decoration: none; }
+.card-links:has(a:nth-child(3)) .live-link { flex-basis: 100%; text-align: center; }
 .site-detail { font-size: 10px; color: var(--muted); margin-top: 10px; margin-bottom: 0; }
 .repositories-link { margin-block: 60px 64px; }
 .repositories-link .text-link { font-size: clamp(20px, 2.1vw, 24px); font-weight: 700; padding-block: 12px; }

@@ -68,7 +68,7 @@ class SiteTests(unittest.TestCase):
                 self.assertEqual(link["href"],
                                  project["site"]["url"] if "site" in project
                                  else project["repository"]["url"])
-                destination_type = "Live Site" if "site" in project else "GitHub Repository"
+                destination_type = project["site"].get("label", "Live Site") if "site" in project else "GitHub Repository"
                 self.assertEqual(link["aria-label"],
                                  f'{project["title"]} — {destination_type}')
                 if "image" in project:
@@ -113,6 +113,16 @@ class SiteTests(unittest.TestCase):
         self.assertTrue(card["browserApp"])
         self.assertEqual(card["site"]["url"], site)
         self.assertEqual(card["image"]["source"], site)
+        room = "https://symphonium-listening-room.rharriszzz.chatgpt.site/"
+        links = [attrs for tag, attrs in Document(build.render_card(card)).elements if tag == "a"]
+        self.assertEqual([a["href"] for a in links if a.get("class") == "live-link"], [room])
+        self.assertEqual([a["href"] for a in links].count(site), 2)
+        self.assertIn("Open Listening Room", self.page)
+        self.assertIn("Pavane demo", self.page)
+        bad = copy.deepcopy(card)
+        bad["site"]["app"]["url"] = "javascript:alert(1)"
+        with self.assertRaises(ValueError):
+            build.validate({**self.data, "projects": [bad]})
         self.assertIn('href="https://github.com/rharriszzz/symphonium-disc-studio"', self.page)
         published = json.loads((ROOT / "dist/projects.json").read_text())
         self.assertEqual([p for p in published["projects"] if p["slug"].startswith("symphonium-")], [card])

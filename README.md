@@ -45,6 +45,9 @@ To add a project:
    `detail` should identify the page type and hosting provider. Omit `site`
    entirely when a working public website cannot be verified; the repository
    link is always present. Do not add private application or dataset links.
+   When the public app and demo have different URLs, give the demo a
+   `site.label` and add `site.app` with its own `url` and `label`. The main
+   button opens the app. The screenshot and demo link open the project page.
 5. Update `verifiedOn` after a full inventory/link review, run the checks below,
    and update `docs/INVENTORY.md` when coverage or publication status changes.
 

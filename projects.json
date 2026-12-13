@@ -171,7 +171,12 @@
       "note": "The demo simulates the disc and tines. Physical playback still needs testing.",
       "site": {
         "url": "https://rharriszzz.github.io/symphonium-disc-studio/",
-        "detail": "Playable disc and piano comparison · GitHub Pages"
+        "label": "Pavane demo",
+        "app": {
+          "url": "https://symphonium-listening-room.rharriszzz.chatgpt.site/",
+          "label": "Open Listening Room"
+        },
+        "detail": "Full player on ChatGPT Sites · Demo on GitHub Pages"
       },
       "image": {
         "path": "assets/images/symphonium-disc-studio.png",
