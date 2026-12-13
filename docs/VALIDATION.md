@@ -311,3 +311,13 @@ and no horizontal overflow. This is desktop responsive emulation.
 Index commit `e3a71c3` deployed successfully in
 [workflow 42128551287](https://github.com/rharriszzz/rharriszzz.github.io/actions/runs/42128551287).
 The default homepage URL serves the intended image; all 43 live links passed.
+
+## Symphonium Disc Studio · 2026-12-13
+
+The project page at https://rharriszzz.github.io/symphonium-disc-studio/ serves
+the eight-bar Pavane excerpt and its piano comparison. The nine served assets
+matched the reviewed build. Chrome playback, rotation, seeking, switching
+instruments, pause and playback in the linked Listening Room passed. The card
+uses a screenshot of that public page at 1152 × 720 before playback. Chrome
+displayed the card and decoded the image at 1250, 820, 390 and 320 CSS pixels.
+The local index build passed 25 tests and all 35 external link checks.

@@ -106,6 +106,17 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("python-ibmdb", self.page)
         self.assertNotIn("python-ibmdb", (ROOT / "dist/projects.json").read_text())
 
+    def test_symphonium_points_to_the_public_demo_and_source(self):
+        slug = "symphonium-disc-studio"
+        card = next(p for p in self.data["projects"] if p["slug"] == slug)
+        site = "https://rharriszzz.github.io/symphonium-disc-studio/"
+        self.assertTrue(card["browserApp"])
+        self.assertEqual(card["site"]["url"], site)
+        self.assertEqual(card["image"]["source"], site)
+        self.assertIn('href="https://github.com/rharriszzz/symphonium-disc-studio"', self.page)
+        published = json.loads((ROOT / "dist/projects.json").read_text())
+        self.assertEqual([p for p in published["projects"] if p["slug"].startswith("symphonium-")], [card])
+
     def test_his_profile_uses_authentic_source_image(self):
         his = next(p for p in self.data["projects"] if p["slug"] == "HIS_profile")
         source = "https://raw.githubusercontent.com/rharriszzz/HIS_profile/master/images/Tree.jpg"

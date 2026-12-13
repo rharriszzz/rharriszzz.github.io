@@ -157,29 +157,34 @@
       }
     },
     {
-      "slug": "symphonium-disc-maker",
-      "title": "Symphonium Disc Maker",
+      "slug": "symphonium-disc-studio",
+      "title": "Symphonium Disc Studio",
       "categories": [
         "craft",
+        "visualization",
         "tools"
       ],
-      "kind": "Music-box geometry & fabrication",
-      "browserApp": false,
-      "description": "Turn note arrangements into SVG and DXF geometry for a 20-note music-box disc, with measured track layouts, drive holes, and printable labels.",
-      "technology": "Python · SVG / DXF",
-      "note": "Reverse-engineering and prototype work; manufactured fit and playback remain to be tested.",
+      "kind": "Interactive music box",
+      "browserApp": true,
+      "description": "Play eight bars of Fauré’s Pavane on a 20-note music box. Watch the holes turn past the reader, switch to piano mid-phrase, or explore 24 pieces in the Listening Room.",
+      "technology": "Python · Web Audio · SVG / DXF",
+      "note": "The demo simulates the disc and tines. Physical playback still needs testing.",
+      "site": {
+        "url": "https://rharriszzz.github.io/symphonium-disc-studio/",
+        "detail": "Playable disc and piano comparison · GitHub Pages"
+      },
       "image": {
-        "path": "assets/images/symphonium-disc-maker.svg",
-        "alt": "Generated Pachelbel sampler disc drawing with circular note tracks, music holes, and a ring of drive holes.",
-        "caption": "Actual generated Pachelbel sampler disc geometry",
-        "source": "https://github.com/rharriszzz/symphonium-disc-maker/blob/main/prototype_pack/pachelbel_preview.svg"
+        "path": "assets/images/symphonium-disc-studio.png",
+        "alt": "Symphonium Disc Studio with a brass-colored perforated disc and music box and piano controls for Fauré’s Pavane.",
+        "caption": "Pavane, bars 27–34 · interactive disc preview",
+        "source": "https://rharriszzz.github.io/symphonium-disc-studio/"
       },
       "repository": {
-        "url": "https://github.com/rharriszzz/symphonium-disc-maker",
+        "url": "https://github.com/rharriszzz/symphonium-disc-studio",
         "public": true,
         "fork": false,
         "archived": false,
-        "lastPushed": "2026-10-02",
+        "lastPushed": "2026-12-13",
         "branch": "main"
       }
     },

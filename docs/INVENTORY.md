@@ -23,7 +23,7 @@ GitHub’s archived flag or an assertion that the code is unsupported.
 | madweave | 2026-11-01 | Original; interactive JavaScript/SVG weaving app, with preserved historical material | GitHub Pages introduction, live editor, guide, and static SVG artwork export | New README, development/testing docs and improvement backlog; original SVG assets; browser-tested restoration fixes and artwork export |
 | navier-stokes-vortex-lab | 2026-09-27 | Original; recent visualization and boundary-control research | No published site found; Pages disabled | README, STATUS.md, source tree, preview.png and rendering evidence; finite kinematic-model limits retained |
 | navier-stokes-physical-approximation | 2026-09-10 | Original; recent numerical/physical research | No published site found; Pages disabled | README, source/config/test tree and committed baseline/reference plots; no accepted nonlinear core claimed |
-| symphonium-disc-maker | 2026-10-02 | Original; recent geometry/fabrication experiment | No published site found; Pages disabled | README, source/test tree, pyproject, reference figures, prototype SVG; pending physical fit retained |
+| symphonium-disc-studio | 2026-12-13 | Original music-box design and playback project | [GitHub Pages demo](https://rharriszzz.github.io/symphonium-disc-studio/) and public Listening Room | Checked public source, Pages deployment and audio. Tested the turning disc, both instruments, seeking and the link to the Listening Room in Chrome. |
 | fft-image-explorer | 2026-11-02 | Original; interactive local Python image analysis | No published site found; Pages disabled | README, Gaussian FFT figure generator and numerical tests, original necklace and saved centerline; reviewed Candidate 5 scientific figure (not an app screenshot) |
 | bead_map | 2026-11-02 | Original; bead-detection and photographic-mask experiments | No published site found; Pages disabled | README, Python image-analysis scripts, original mask images and reproducible two-panel illustration in docs/figures |
 | hsv_tools | 2026-11-02 | Original; interactive HSV selection and pixel-count utilities | No published site found; Pages disabled | README, actual HSV Picker mask illustration, histogram figure, reproducible generator, tests, original photo and masks |
@@ -55,8 +55,9 @@ photograph. MadWeave embeds its original fiberwoman.com design rendered in the
 current editor, selected on 2026-11-05 as documented below. Vortex Lab uses its
 committed illustrative tank preview. Physical Approximation uses the published
 explicit comparison plot, whose title states that nonlinear core corrections
-are omitted. Symphonium uses its generated sampler SVG, not a photo of a tested
-physical disc. FFT Image Explorer uses a computed two-panel scientific
+are omitted. Symphonium uses a 1152 × 720 Chrome screenshot of the public
+Pavane demo before playback, captured on 2026-12-13. The animated disc uses
+the 98-hole layout for measures 27–34. FFT Image Explorer uses a computed two-panel scientific
 illustration from its original necklace photograph and actual Gaussian-windowed
 2D FFT, not an application screenshot. Recipes embeds its reviewed actual
 homepage screenshot from
