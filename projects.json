@@ -96,6 +96,37 @@
       }
     },
     {
+      "slug": "ai-works",
+      "title": "AI Works",
+      "categories": [
+        "research",
+        "tools"
+      ],
+      "kind": "Searchable research calendar",
+      "browserApp": true,
+      "description": "Explore songs, films, and poetry about AI alongside research in mathematics, science, and AI. Search by creator or topic, browse by date, and follow each entry back to its source.",
+      "technology": "Python · HTML / CSS / JavaScript",
+      "site": {
+        "url": "https://rharriszzz.github.io/ai-works/",
+        "label": "Open calendar",
+        "detail": "Research calendar · GitHub Pages"
+      },
+      "image": {
+        "path": "assets/images/ai-works.png",
+        "alt": "AI Works calendar showing December 2026, archive search, filters, and the first recommendation for December 16.",
+        "caption": "Research calendar · December 2026",
+        "source": "https://rharriszzz.github.io/ai-works/"
+      },
+      "repository": {
+        "url": "https://github.com/rharriszzz/ai-works",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPushed": "2026-12-17",
+        "branch": "main"
+      }
+    },
+    {
       "slug": "arxiv-shelf",
       "title": "arXiv Shelf",
       "categories": [

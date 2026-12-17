@@ -321,3 +321,12 @@ instruments, pause and playback in the linked Listening Room passed. The card
 uses a screenshot of that public page at 1152 × 720 before playback. Chrome
 displayed the card and decoded the image at 1250, 820, 390 and 320 CSS pixels.
 The local index build passed 25 tests and all 35 external link checks.
+
+## AI Works · December 16, 2026
+
+The local build contains 11 project cards. All 25 unit tests passed and
+all 38 external links responded successfully. In Google Chrome, the local
+preview loaded the AI Works screenshot and the calendar button accepted
+keyboard focus at 1360, 820, 390 and 320 CSS pixels without horizontal
+overflow. Both the image and the button point to the public calendar root.
+Following the button and searching for Telosapien returned matching entries.

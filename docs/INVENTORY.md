@@ -6,17 +6,17 @@ requests, HTTPS checks, and browser inspection. No other repository was modified
 The original API snapshots and local investigation files were kept outside this
 checkout and are not part of the published artifact.
 
-The current index source describes **17 repositories**: 10 projects in a single
+The current index source describes **18 repositories** with 11 projects in a single
 ordered directory, six editorially unlisted projects (four historical
 repositories and the two Navier–Stokes research projects), and this
-central index. All 16 other retained repositories remain documented here,
-but only 10 are currently shown on the index website. No private repository names, data, or files are included. No repository
+central index. No private repository names, data, or files are included. No repository
 was marked archived in GitHub. “Historical” below describes age and context, not
 GitHub’s archived flag or an assertion that the code is unsupported.
 
 | Repository | Last push | Provenance / role | Verified website | Assets and evidence inspected |
 | --- | --- | --- | --- | --- |
 | reversi | 2026-11-01 | Original; recent; interactive browser game and coach | GitHub Pages; playable, engine responds after a move | README, index, Pages workflow/settings, public app, icon, research diagrams; fresh screenshot captured |
+| ai-works | 2026-12-17 UTC | Searchable calendar of creative works and research | [Public calendar](https://rharriszzz.github.io/ai-works/) on GitHub Pages | Checked public repository metadata, README, calendar source, Pages URL and live search in Chrome. |
 | arxiv-shelf | 2026-11-01 | Original; recent; local PDF library | GitHub Pages introduction; separately hosted browser edition may require permission | README, docs/index.html, public screenshot, workflow/settings; no catalog files copied |
 | recipes | 2026-11-01 | Original; new static recipe collection | GitHub Pages recipe browser and print-friendly pages; production deployment documented | README, migration report, Pages workflow, production QA; reviewed actual homepage screenshot and reproducible Playwright capture script |
 | beads | 2026-11-01 | Original; curated pattern, geometry and photographic research; full archive retained on its research branch | https://rharriszzz.github.io/beads/ — GitHub Pages introduction and small pattern viewer; live desktop/mobile interactions verified | New README/topical docs, pinned source provenance, actual photo/R344/R345/R346 figures, separate R347 evidence epoch, standalone graph-paper code/tests, explicit publication allowlist; historical gallery retained |
@@ -42,6 +42,12 @@ because the actual GET returned 404. NumPy’s upstream site is not presented as
 a personal project deployment.
 
 ## Image provenance
+
+The AI Works image is a 1056 × 660 Chrome capture of the public calendar
+on December 16, 2026 (New York time). To refresh it, open the calendar in a
+fresh profile at that viewport size with default filters and capture the
+visible page at 1× scale. Save it as `assets/images/ai-works.png` and update
+the month and visible details in the caption and alt text.
 
 Every `image.source` in `projects.json` identifies the public origin. Assets are
 copied without visual alterations. The Reversi screenshot contains only the

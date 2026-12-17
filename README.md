@@ -60,8 +60,8 @@ free of browser chrome, local paths, personal files, tokens, and private data.
 Check licensing and attribution before copying third-party material.
 
 Local images in this index are unmodified copies of public repository assets, except
-for screenshots of Reversi after a real move and Symphonium Disc Studio before playback.
-Both were captured from their public apps.
+for screenshots of Reversi after a real move, the AI Works research calendar,
+and Symphonium Disc Studio before playback. These came from their public apps.
 Their source locations are recorded in the catalog and [asset notes](docs/INVENTORY.md).
 The arXiv Shelf image was already published on its public landing page; no local
 catalog or PDF collection is copied here. FFT Image Explorer uses a
