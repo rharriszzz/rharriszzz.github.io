@@ -6,9 +6,9 @@ requests, HTTPS checks, and browser inspection. No other repository was modified
 The original API snapshots and local investigation files were kept outside this
 checkout and are not part of the published artifact.
 
-The current index source describes **18 repositories** with 11 projects in a single
-ordered directory, six editorially unlisted projects (four historical
-repositories and the two Navier–Stokes research projects), and this
+The current index source describes **18 repositories** with 12 projects in a single
+ordered directory, five editorially unlisted projects (four historical
+repositories and Navier–Stokes Physical Approximation), and this
 central index. No private repository names, data, or files are included. No repository
 was marked archived in GitHub. “Historical” below describes age and context, not
 GitHub’s archived flag or an assertion that the code is unsupported.
@@ -21,7 +21,7 @@ GitHub’s archived flag or an assertion that the code is unsupported.
 | recipes | 2026-11-01 | Original; new static recipe collection | GitHub Pages recipe browser and print-friendly pages; production deployment documented | README, migration report, Pages workflow, production QA; reviewed actual homepage screenshot and reproducible Playwright capture script |
 | beads | 2026-11-01 | Original; curated pattern, geometry and photographic research; full archive retained on its research branch | https://rharriszzz.github.io/beads/ — GitHub Pages introduction and small pattern viewer; live desktop/mobile interactions verified | New README/topical docs, pinned source provenance, actual photo/R344/R345/R346 figures, separate R347 evidence epoch, standalone graph-paper code/tests, explicit publication allowlist; historical gallery retained |
 | madweave | 2026-11-01 | Original; interactive JavaScript/SVG weaving app, with preserved historical material | GitHub Pages introduction, live editor, guide, and static SVG artwork export | New README, development/testing docs and improvement backlog; original SVG assets; browser-tested restoration fixes and artwork export |
-| navier-stokes-vortex-lab | 2026-09-27 | Original; recent visualization and boundary-control research | No published site found; Pages disabled | README, STATUS.md, source tree, preview.png and rendering evidence; finite kinematic-model limits retained |
+| navier-stokes-vortex-lab | 2026-12-19 UTC | Water vortex research | Illustrated summary on the research branch of GitHub | Single-ring section data, plot, research summary and public image checked |
 | navier-stokes-physical-approximation | 2026-09-10 | Original; recent numerical/physical research | No published site found; Pages disabled | README, source/config/test tree and committed baseline/reference plots; no accepted nonlinear core claimed |
 | symphonium-disc-studio | 2026-12-13 | Original music-box design and playback project | [GitHub Pages demo](https://rharriszzz.github.io/symphonium-disc-studio/) and public Listening Room | Checked public source, Pages deployment and audio. Tested the turning disc, both instruments, seeking and the link to the Listening Room in Chrome. |
 | fft-image-explorer | 2026-11-02 | Original; interactive local Python image analysis | No published site found; Pages disabled | README, Gaussian FFT figure generator and numerical tests, original necklace and saved centerline; reviewed Candidate 5 scientific figure (not an app screenshot) |
@@ -58,8 +58,7 @@ The arXiv Shelf screenshot comes from the already public `docs/assets/` landing
 page asset, not from a private local library. It is labeled as a browser-edition
 screenshot, not as the public introduction’s UI. Beads uses an original input
 photograph. MadWeave embeds its original fiberwoman.com design rendered in the
-current editor, selected on 2026-11-05 as documented below. Vortex Lab uses its
-committed illustrative tank preview. Physical Approximation uses the published
+current editor, selected on 2026-11-05 as documented below. Vortex Lab uses the computed ring cutaway described below. Physical Approximation uses the published
 explicit comparison plot, whose title states that nonlinear core corrections
 are omitted. Symphonium uses a 1152 × 720 Chrome screenshot of the public
 Pavane demo before playback, captured on 2026-12-13. The animated disc uses
@@ -161,9 +160,9 @@ paths against the original SVG. MadWeave commit `25fbd35` published it first;
 
 On 2026-11-01, Navier–Stokes Vortex Lab was removed from the central index
 at the owner's request, without deleting, archiving, or otherwise modifying
-its public repository. The current preview mainly depicts a tank and tracer
+its public repository. The old preview mainly depicted a tank and tracer
 particles, while the interesting physical behavior and boundary-control
-questions are not yet conveyed clearly enough for this project index.
+questions were hard to see in the image.
 The owner subsequently chose to hide Navier–Stokes Physical Approximation as
 well. Its research investigated extremely separated mathematical scales,
 and its published work has not established an accepted nonlinear core or
@@ -171,9 +170,18 @@ a physically realizable vortex. The owner would prefer to understand the
 Reynolds-number, physical-scale, and laboratory-feasibility questions
 before presenting it as a public project.
 
-Both repositories remain public and unchanged. These are reversible editorial
-visibility decisions, **not** findings that the numerical work is invalid
-and **not** decisions about restarting or abandoning research.
+On 2026-12-18 (New York time), the owner approved relisting Vortex Lab.
+The [illustrated summary](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/research/water-vortex-limits/docs/physics-first/OVERVIEW.md)
+describes one simulated ring and the proposed two-ring experiment. The
+separate Physical Approximation project remains unlisted.
+
+The new image is an unmodified copy of the [published ring cutaway](https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/e204b040d4eb49fdc171dc4fedfacac7ab0a4574/docs/figures/ring-section.png).
+The source project sweeps the saved 20 ms vorticity section through 270°
+to expose the core. Its percentages come from the full section of a viscous,
+constant-density simulation. For a refresh, follow the summary's figure
+instructions, review the 1600 × 1000 plot and 400 × 250 preview, then copy
+the published PNG and update its source commit. The old tank preview stays
+out of the deployment. This scoped update leaves the full review date intact.
 
 ## Verification scope
 

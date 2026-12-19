@@ -231,26 +231,30 @@
         "research",
         "visualization"
       ],
-      "kind": "Visualization & experimental research",
+      "kind": "Fluid dynamics",
       "browserApp": false,
-      "description": "A Python and POV-Ray pipeline for visualizing finite-scale swirling flow, alongside research into boundary control and the feasibility of a physical water experiment.",
-      "technology": "Python · POV-Ray · ffmpeg",
-      "note": "The rendered tracer model is a kinematic analogue, not a validated Navier–Stokes solution or a demonstration of a singularity.",
+      "description": "Can one vortex ring make another tighten? In a simulation of a single ring, the core narrowed in one direction while its effective area grew by 1.46%.",
+      "technology": "Python · NumPy · Matplotlib",
+      "note": "The two-ring experiment would test whether stretching can overcome viscous spreading in water.",
+      "site": {
+        "url": "https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/research/water-vortex-limits/docs/physics-first/OVERVIEW.md",
+        "label": "Read the summary",
+        "detail": "Illustrated research summary · GitHub"
+      },
       "image": {
-        "path": "assets/images/navier-stokes-vortex-lab.png",
-        "alt": "POV-Ray preview of a transparent blue tank containing green tracer markers.",
-        "caption": "Repository render · illustrative tracer visualization",
-        "source": "https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/main/preview.png"
+        "path": "assets/images/vortex-ring-section.png",
+        "alt": "Cutaway of one simulated water vortex ring after 20 milliseconds. Its core narrowed 2.94% along one axis and widened 6.10% along the other.",
+        "caption": "Simulated vortex ring · Cutaway shows the spinning core",
+        "source": "https://github.com/rharriszzz/navier-stokes-vortex-lab/blob/e204b040d4eb49fdc171dc4fedfacac7ab0a4574/docs/figures/ring-section.png"
       },
       "repository": {
         "url": "https://github.com/rharriszzz/navier-stokes-vortex-lab",
         "public": true,
         "fork": false,
         "archived": false,
-        "lastPushed": "2026-09-27",
+        "lastPushed": "2026-12-19",
         "branch": "main"
-      },
-      "listed": false
+      }
     },
     {
       "slug": "navier-stokes-physical-approximation",

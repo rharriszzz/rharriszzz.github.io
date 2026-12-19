@@ -26,7 +26,9 @@ Set `listed: false` on an entry to exclude it from the website, search, counts,
 public JSON catalog, and deployed assets without deleting its source metadata.
 Omit the property (or use `true`) to list a project again. Historical projects
 are included selectively: HIS Profile remains listed; Sound, z/OS Python,
-IzODA documentation, the NumPy fork, and both Navier–Stokes research repositories are currently unlisted.
+IzODA documentation, the NumPy fork, and Navier–Stokes Physical Approximation
+are currently unlisted. Navier–Stokes Vortex Lab links to the illustrated
+water study on its research branch. Its card uses the published ring cutaway.
 Sound can be restored if the project becomes interesting again.
 Deleted repositories should be removed from `projects.json`, not retained as
 unlisted entries; the deleted Python IBM DB fork was removed accordingly.

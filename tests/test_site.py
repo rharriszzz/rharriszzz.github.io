@@ -91,7 +91,6 @@ class SiteTests(unittest.TestCase):
     def test_unlisted_projects_do_not_leak_into_published_site_or_catalog(self):
         unlisted = {p["slug"] for p in self.data["projects"] if not p.get("listed", True)}
         self.assertEqual(unlisted, {"sound", "zos_python", "izODA.github.io", "numpy",
-                                    "navier-stokes-vortex-lab",
                                     "navier-stokes-physical-approximation"})
         published = json.loads((ROOT / "dist/projects.json").read_text())
         self.assertEqual(
@@ -101,10 +100,28 @@ class SiteTests(unittest.TestCase):
         for slug in unlisted:
             self.assertNotIn(f'data-project="{slug}"', self.page)
         self.assertIn('data-project="HIS_profile"', self.page)
-        self.assertNotIn('data-project="navier-stokes-vortex-lab"', self.page)
         self.assertNotIn('data-project="navier-stokes-physical-approximation"', self.page)
         self.assertNotIn("python-ibmdb", self.page)
         self.assertNotIn("python-ibmdb", (ROOT / "dist/projects.json").read_text())
+
+    def test_vortex_lab_links_to_the_water_study_and_publishes_the_cutaway(self):
+        slug = "navier-stokes-vortex-lab"
+        published = json.loads((ROOT / "dist/projects.json").read_text())
+        entry = next(p for p in published["projects"] if p["slug"] == slug)
+        self.assertFalse(entry["browserApp"])
+        url = (f"https://github.com/rharriszzz/{slug}/blob/"
+               "research/water-vortex-limits/docs/physics-first/OVERVIEW.md")
+        self.assertEqual(entry["site"]["url"], url)
+        self.assertEqual(entry["site"]["label"], "Read the summary")
+        self.assertEqual(build.render_card(entry).count(f'href="{url}"'), 2)
+        self.assertIn("simulation", entry["description"])
+        image = entry["image"]
+        self.assertIn("simulated", image["alt"])
+        self.assertTrue(image["source"].endswith("/docs/figures/ring-section.png"))
+        asset = Path("assets/images/vortex-ring-section.png")
+        self.assertEqual(image["path"], asset.as_posix())
+        self.assertEqual((ROOT / "dist" / asset).read_bytes(), (ROOT / asset).read_bytes())
+        self.assertFalse((ROOT / "dist/assets/images/navier-stokes-vortex-lab.png").exists())
 
     def test_symphonium_points_to_the_public_demo_and_source(self):
         slug = "symphonium-disc-studio"
