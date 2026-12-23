@@ -41,19 +41,19 @@
         "visualization",
         "tools"
       ],
-      "kind": "Research series & interactive calculator",
+      "kind": "Research series & interactive calculators",
       "browserApp": true,
-      "description": "Could AI cost less in orbit? Four illustrated articles explore launch costs, cooling, training and hardware. Adjust the assumptions to compare the cost per useful hour in space and on Earth.",
+      "description": "Could AI cost less in orbit? Five illustrated articles cover launch, cooling, workloads, hardware and mass production. Price a million satellites, compare observation orbits or explore the research behind the estimates.",
       "technology": "Python · HTML / CSS / JavaScript · SVG",
-      "note": "The calculator uses illustrative prices and failure rates.",
+      "note": "The calculators use illustrative prices and failure rates. The reading guide includes BibTeX and RIS downloads.",
       "site": {
         "url": "https://rharriszzz.github.io/orbital-inference/",
         "label": "Read the series",
         "app": {
           "url": "https://rharriszzz.github.io/orbital-inference/hardware.html",
-          "label": "Try the calculator"
+          "label": "Try the hardware calculator"
         },
-        "detail": "Articles and calculator · GitHub Pages"
+        "detail": "Articles, calculators and research guide · GitHub Pages"
       },
       "image": {
         "path": "assets/images/orbital-inference.svg",
