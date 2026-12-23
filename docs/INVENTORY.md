@@ -6,7 +6,7 @@ requests, HTTPS checks, and browser inspection. No other repository was modified
 The original API snapshots and local investigation files were kept outside this
 checkout and are not part of the published artifact.
 
-The current index source describes **19 repositories** with 13 projects in a single
+The current index source describes **20 repositories** with 14 projects in a single
 ordered directory, five editorially unlisted projects (four historical
 repositories and Navier–Stokes Physical Approximation), and this
 central index. No private repository names, data, or files are included. No repository
@@ -17,6 +17,7 @@ GitHub’s archived flag or an assertion that the code is unsupported.
 | --- | --- | --- | --- | --- |
 | reversi | 2026-11-01 | Original; recent; interactive browser game and coach | GitHub Pages; playable, engine responds after a move | README, index, Pages workflow/settings, public app, icon, research diagrams; fresh screenshot captured |
 | orbital-inference | 2026-12-23 UTC | Cost and engineering of AI inference in orbit | [Five articles](https://rharriszzz.github.io/orbital-inference/), [manufacturing calculator](https://rharriszzz.github.io/orbital-inference/scale.html#production), [observation missions](https://rharriszzz.github.io/orbital-inference/missions.html), [hardware calculator](https://rharriszzz.github.io/orbital-inference/hardware.html) and [research guide](https://rharriszzz.github.io/orbital-inference/references.html) | Reviewed the public repository, figures, citation downloads, Pages deployment and calculator controls in Chrome. |
+| ai-economics | 2026-12-23 UTC | Economics of AI companies and computing facilities | [Article](https://rharriszzz.github.io/ai-economics/), [PDF](https://rharriszzz.github.io/ai-economics/ai-economics.pdf) and [interactive cost model](https://rharriszzz.github.io/ai-economics/#test) | Reviewed the repository, checked the public files against the build and exercised the calculator in Chrome. |
 | ai-works | 2026-12-17 UTC | Searchable calendar of creative works and research | [Public calendar](https://rharriszzz.github.io/ai-works/) on GitHub Pages | Checked public repository metadata, README, calendar source, Pages URL and live search in Chrome. |
 | arxiv-shelf | 2026-11-01 | Original; recent; local PDF library | GitHub Pages introduction; separately hosted browser edition may require permission | README, docs/index.html, public screenshot, workflow/settings; no catalog files copied |
 | recipes | 2026-11-01 | Original; new static recipe collection | GitHub Pages recipe browser and print-friendly pages; production deployment documented | README, migration report, Pages workflow, production QA; reviewed actual homepage screenshot and reproducible Playwright capture script |
@@ -47,6 +48,10 @@ a personal project deployment.
 The Orbital Inference card uses an unmodified copy of the series’
 [satellite illustration](https://github.com/rharriszzz/orbital-inference/blob/6726669f1997d5ffe13f561e9e50baf5dba68489/website/orbit.svg).
 It shows how the solar array and radiator serve different roles on a conceptual spacecraft.
+
+The AI Economics card uses the original [cost breakdown](https://github.com/rharriszzz/ai-economics/blob/7ac90653fc558b134023a5a79475ad5e524e7384/costs.svg)
+from the 100 MW calculator. The source repository's `figure.py` generates
+that illustration from the assumptions in `analysis.py`.
 
 The AI Works image is a 1056 × 660 Chrome capture of the public calendar
 on December 16, 2026 (New York time). To refresh it, open the calendar in a

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="title desc">
+<title id="title">The annual cost of a 100 MW AI data center</title>
+<desc id="desc">Of $899 million per year, computers account for about $659 million and electricity for $71 million.</desc>
+<rect width="960" height="600" fill="#0a2439"/>
+<g font-family="Arial, sans-serif" fill="#ecf6f4">
+<text x="54" y="78" font-size="33" letter-spacing="3" fill="#99e1d6">AI ECONOMICS  /  100 MW</text>
+<text x="52" y="166" font-size="60" font-family="Georgia, serif">Where the money goes</text>
+<text x="54" y="254" font-size="36">Computers</text>
+<rect x="297" y="228" height="27" width="425" rx="3" fill="#243f52"/>
+<rect x="297" y="228" height="27" width="425.0" rx="3" fill="#87dbcc"/>
+<text x="905" y="254" text-anchor="end" font-size="36">$659.5M</text>
+<text x="54" y="331" font-size="36">Building</text>
+<rect x="297" y="305" height="27" width="425" rx="3" fill="#243f52"/>
+<rect x="297" y="305" height="27" width="95.7" rx="3" fill="#87dbcc"/>
+<text x="905" y="331" text-anchor="end" font-size="36">$148.6M</text>
+<text x="54" y="408" font-size="36">Electricity</text>
+<rect x="297" y="382" height="27" width="425" rx="3" fill="#243f52"/>
+<rect x="297" y="382" height="27" width="45.4" rx="3" fill="#efbb7e"/>
+<text x="905" y="408" text-anchor="end" font-size="36">$70.5M</text>
+<text x="54" y="485" font-size="36">Operations</text>
+<rect x="297" y="459" height="27" width="425" rx="3" fill="#243f52"/>
+<rect x="297" y="459" height="27" width="12.9" rx="3" fill="#87dbcc"/>
+<text x="905" y="485" text-anchor="end" font-size="36">$20.0M</text>
+<text x="54" y="553" font-size="28" fill="#c0d4e1">Annual costs including a 10% return on capital</text>
+</g></svg>

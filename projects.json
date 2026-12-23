@@ -71,6 +71,42 @@
       }
     },
     {
+      "slug": "ai-economics",
+      "title": "Who pays for the next AI data center?",
+      "categories": [
+        "research",
+        "tools"
+      ],
+      "kind": "AI economics & interactive calculator",
+      "browserApp": true,
+      "description": "Who earns a profit from AI, and which customers can pay for it? Test how equipment life, electricity prices and the share of a 100 MW campus sold to customers affect the break-even price.",
+      "technology": "Python · HTML / CSS / JavaScript · SVG",
+      "note": "The article includes a six-page PDF and 24 sources. Campus costs are illustrative.",
+      "site": {
+        "url": "https://rharriszzz.github.io/ai-economics/",
+        "label": "Read the article",
+        "app": {
+          "url": "https://rharriszzz.github.io/ai-economics/#test",
+          "label": "Try the calculator"
+        },
+        "detail": "Article and calculator · GitHub Pages"
+      },
+      "image": {
+        "path": "assets/images/ai-economics.svg",
+        "alt": "Annual costs for a 100 MW AI facility, including $659.5 million for computers and $70.5 million for electricity.",
+        "caption": "Illustrative annual costs for a 100 MW facility",
+        "source": "https://rharriszzz.github.io/ai-economics/costs.svg"
+      },
+      "repository": {
+        "url": "https://github.com/rharriszzz/ai-economics",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPushed": "2026-12-23",
+        "branch": "main"
+      }
+    },
+    {
       "slug": "beads",
       "title": "Beads",
       "categories": [

@@ -137,6 +137,15 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(entry["image"]["path"], asset.as_posix())
         self.assertEqual((ROOT / "dist" / asset).read_bytes(), (ROOT / asset).read_bytes())
 
+    def test_ai_economics_links_to_the_article_and_model(self):
+        entry = next(p for p in self.data["projects"] if p["slug"] == "ai-economics")
+        url = "https://rharriszzz.github.io/ai-economics/"
+        self.assertEqual(entry["site"]["url"], url)
+        self.assertEqual(entry["site"]["app"]["url"], url + "#test")
+        self.assertIn(f'href="{url}#test"', self.page)
+        image = Path(entry["image"]["path"])
+        self.assertEqual((ROOT / image).read_bytes(), (ROOT / "dist" / image).read_bytes())
+
     def test_symphonium_points_to_the_public_demo_and_source(self):
         slug = "symphonium-disc-studio"
         card = next(p for p in self.data["projects"] if p["slug"] == slug)
