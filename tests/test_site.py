@@ -123,6 +123,20 @@ class SiteTests(unittest.TestCase):
         self.assertEqual((ROOT / "dist" / asset).read_bytes(), (ROOT / asset).read_bytes())
         self.assertFalse((ROOT / "dist/assets/images/navier-stokes-vortex-lab.png").exists())
 
+    def test_orbital_inference_links_the_series_and_live_calculator(self):
+        slug = "orbital-inference"
+        published = json.loads((ROOT / "dist/projects.json").read_text())
+        entry = next(p for p in published["projects"] if p["slug"] == slug)
+        site = f"https://rharriszzz.github.io/{slug}/"
+        self.assertTrue(entry["browserApp"])
+        card = build.render_card(entry)
+        self.assertEqual(card.count(f'href="{site}"'), 2)
+        self.assertIn(f'class="live-link" href="{site}hardware.html"', card)
+        self.assertIn(f'href="https://github.com/rharriszzz/{slug}"', card)
+        asset = Path("assets/images/orbital-inference.svg")
+        self.assertEqual(entry["image"]["path"], asset.as_posix())
+        self.assertEqual((ROOT / "dist" / asset).read_bytes(), (ROOT / asset).read_bytes())
+
     def test_symphonium_points_to_the_public_demo_and_source(self):
         slug = "symphonium-disc-studio"
         card = next(p for p in self.data["projects"] if p["slug"] == slug)

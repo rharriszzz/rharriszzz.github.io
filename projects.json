@@ -34,6 +34,43 @@
       }
     },
     {
+      "slug": "orbital-inference",
+      "title": "Orbital Inference",
+      "categories": [
+        "research",
+        "visualization",
+        "tools"
+      ],
+      "kind": "Research series & interactive calculator",
+      "browserApp": true,
+      "description": "Could AI cost less in orbit? Four illustrated articles explore launch costs, cooling, training and hardware. Adjust the assumptions to compare the cost per useful hour in space and on Earth.",
+      "technology": "Python · HTML / CSS / JavaScript · SVG",
+      "note": "The calculator uses illustrative prices and failure rates.",
+      "site": {
+        "url": "https://rharriszzz.github.io/orbital-inference/",
+        "label": "Read the series",
+        "app": {
+          "url": "https://rharriszzz.github.io/orbital-inference/hardware.html",
+          "label": "Try the calculator"
+        },
+        "detail": "Articles and calculator · GitHub Pages"
+      },
+      "image": {
+        "path": "assets/images/orbital-inference.svg",
+        "alt": "A computing satellite above Earth’s horizon with the solar array and radiator labeled.",
+        "caption": "Concept illustration of an orbital computer",
+        "source": "https://rharriszzz.github.io/orbital-inference/orbit.svg"
+      },
+      "repository": {
+        "url": "https://github.com/rharriszzz/orbital-inference",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPushed": "2026-12-23",
+        "branch": "main"
+      }
+    },
+    {
       "slug": "beads",
       "title": "Beads",
       "categories": [

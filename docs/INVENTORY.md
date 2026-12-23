@@ -6,7 +6,7 @@ requests, HTTPS checks, and browser inspection. No other repository was modified
 The original API snapshots and local investigation files were kept outside this
 checkout and are not part of the published artifact.
 
-The current index source describes **18 repositories** with 12 projects in a single
+The current index source describes **19 repositories** with 13 projects in a single
 ordered directory, five editorially unlisted projects (four historical
 repositories and Navier–Stokes Physical Approximation), and this
 central index. No private repository names, data, or files are included. No repository
@@ -16,6 +16,7 @@ GitHub’s archived flag or an assertion that the code is unsupported.
 | Repository | Last push | Provenance / role | Verified website | Assets and evidence inspected |
 | --- | --- | --- | --- | --- |
 | reversi | 2026-11-01 | Original; recent; interactive browser game and coach | GitHub Pages; playable, engine responds after a move | README, index, Pages workflow/settings, public app, icon, research diagrams; fresh screenshot captured |
+| orbital-inference | 2026-12-23 UTC | Cost and engineering of AI inference in orbit | [Four articles](https://rharriszzz.github.io/orbital-inference/) and [live calculator](https://rharriszzz.github.io/orbital-inference/hardware.html) on GitHub Pages | Checked the public repository, article sources, figures, Pages deployment and calculator controls in Chrome. |
 | ai-works | 2026-12-17 UTC | Searchable calendar of creative works and research | [Public calendar](https://rharriszzz.github.io/ai-works/) on GitHub Pages | Checked public repository metadata, README, calendar source, Pages URL and live search in Chrome. |
 | arxiv-shelf | 2026-11-01 | Original; recent; local PDF library | GitHub Pages introduction; separately hosted browser edition may require permission | README, docs/index.html, public screenshot, workflow/settings; no catalog files copied |
 | recipes | 2026-11-01 | Original; new static recipe collection | GitHub Pages recipe browser and print-friendly pages; production deployment documented | README, migration report, Pages workflow, production QA; reviewed actual homepage screenshot and reproducible Playwright capture script |
@@ -42,6 +43,10 @@ because the actual GET returned 404. NumPy’s upstream site is not presented as
 a personal project deployment.
 
 ## Image provenance
+
+The Orbital Inference card uses an unmodified copy of the series’
+[satellite illustration](https://github.com/rharriszzz/orbital-inference/blob/6726669f1997d5ffe13f561e9e50baf5dba68489/website/orbit.svg).
+It shows how the solar array and radiator serve different roles on a conceptual spacecraft.
 
 The AI Works image is a 1056 × 660 Chrome capture of the public calendar
 on December 16, 2026 (New York time). To refresh it, open the calendar in a
