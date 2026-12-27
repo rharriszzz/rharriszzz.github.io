@@ -45,7 +45,7 @@
       "browserApp": true,
       "description": "Could AI cost less in orbit? Five illustrated articles cover launch, cooling, workloads, hardware and mass production. Price a million satellites, compare observation orbits or explore the research behind the estimates.",
       "technology": "Python · HTML / CSS / JavaScript · SVG",
-      "note": "The series now lives in AI Economics. The original repository keeps the December 22 edition and links to the active project.",
+      "note": "The public archive preserves the December 22 edition. AI Economics now hosts the active series.",
       "site": {
         "url": "https://rharriszzz.github.io/ai-economics/orbit/",
         "label": "Read the series",
@@ -65,23 +65,25 @@
         "url": "https://github.com/rharriszzz/orbital-inference",
         "public": true,
         "fork": false,
-        "archived": false,
+        "archived": true,
         "lastPushed": "2026-12-27",
         "branch": "main"
-      }
+      },
+      "listed": false
     },
     {
       "slug": "ai-economics",
       "title": "AI Economics",
       "categories": [
         "research",
+        "visualization",
         "tools"
       ],
       "kind": "Data centers, satellites & interactive calculators",
       "browserApp": true,
-      "description": "What if every suitable AI computer on Earth is booked? Compare a three-week satellite rental with the cost of waiting. Explore 27 million requests and see how long a rush lasts.",
+      "description": "Who pays for the next AI data center? Price a 100 MW campus, then compare the cost of waiting for an available computer on Earth with renting one in orbit.",
       "technology": "Python · HTML / CSS / JavaScript · SVG",
-      "note": "The companion article asks who can profit from AI and what a 100 MW campus must earn. Both studies include a calculator, sources and a PDF.",
+      "note": "The five-part Orbital Inference series explores launch costs, cooling, workloads, hardware and mass production. The capacity study examines 27 million AI requests.",
       "site": {
         "url": "https://rharriszzz.github.io/ai-economics/",
         "label": "Data center economics",
@@ -89,7 +91,17 @@
           "url": "https://rharriszzz.github.io/ai-economics/capacity/",
           "label": "Explore the capacity study"
         },
-        "detail": "Articles, calculators and printable editions · GitHub Pages"
+        "detail": "Articles, calculators and printable editions · GitHub Pages",
+        "related": [
+          {
+            "url": "https://rharriszzz.github.io/ai-economics/orbit/",
+            "label": "Orbital Inference"
+          },
+          {
+            "url": "https://rharriszzz.github.io/ai-economics/orbit/hardware.html",
+            "label": "Hardware calculator"
+          }
+        ]
       },
       "image": {
         "path": "assets/images/ai-economics.svg",

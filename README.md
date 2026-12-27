@@ -27,7 +27,9 @@ public JSON catalog, and deployed assets without deleting its source metadata.
 Omit the property (or use `true`) to list a project again. Historical projects
 are included selectively: HIS Profile remains listed; Sound, z/OS Python,
 IzODA documentation, the NumPy fork, and Navier–Stokes Physical Approximation
-are currently unlisted. Navier–Stokes Vortex Lab links to the illustrated
+are currently unlisted. The AI Economics entry includes the Orbital Inference
+series. Its original repository is archived and unlisted.
+Navier–Stokes Vortex Lab links to the illustrated
 water study on its research branch. Its card uses the published ring cutaway.
 Sound can be restored if the project becomes interesting again.
 Deleted repositories should be removed from `projects.json`, not retained as
@@ -50,6 +52,8 @@ To add a project:
    When the public app and demo have different URLs, give the demo a
    `site.label` and add `site.app` with its own `url` and `label`. The main
    button opens the app. The screenshot and demo link open the project page.
+   For a collection, use `site.related` to list additional pages. Each link
+   needs a public HTTPS `url` and a short `label`.
 5. Update `verifiedOn` after a full inventory/link review, run the checks below,
    and update `docs/INVENTORY.md` when coverage or publication status changes.
 

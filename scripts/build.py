@@ -54,6 +54,13 @@ def validate(data, root=ROOT):
                 validate_url(app["url"])
                 if not app["label"].strip() or not project["site"].get("label", "").strip():
                     raise ValueError(f"Label both the app and project page: {slug}")
+            related = project["site"].get("related", [])
+            if not isinstance(related, list):
+                raise ValueError(f"Expected a list of related pages: {slug}")
+            for link in related:
+                if not isinstance(link, dict) or not isinstance(link.get("label"), str) or not link["label"].strip():
+                    raise ValueError(f"Label the related page: {slug}")
+                validate_url(link.get("url", ""))
         if "image" in project:
             image = project["image"]
             if ("path" in image) == ("url" in image):
@@ -116,7 +123,7 @@ def render_card(project):
     if "site" in p:
         site = p["site"]
         links = [site["app"], site] if "app" in site else [site]
-        for i, link in enumerate(links):
+        for i, link in enumerate(links + site.get("related", [])):
             label = escape(link.get("label", "Live Site"))
             css = ' class="live-link"' if i == 0 else ''
             live += (f'<a{css} href="{escape(link["url"])}" aria-label="{escape(p["title"])} — {label}">'

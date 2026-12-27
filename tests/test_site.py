@@ -91,7 +91,7 @@ class SiteTests(unittest.TestCase):
     def test_unlisted_projects_do_not_leak_into_published_site_or_catalog(self):
         unlisted = {p["slug"] for p in self.data["projects"] if not p.get("listed", True)}
         self.assertEqual(unlisted, {"sound", "zos_python", "izODA.github.io", "numpy",
-                                    "navier-stokes-physical-approximation"})
+                                    "navier-stokes-physical-approximation", "orbital-inference"})
         published = json.loads((ROOT / "dist/projects.json").read_text())
         self.assertEqual(
             [p["slug"] for p in published["projects"]],
@@ -123,28 +123,34 @@ class SiteTests(unittest.TestCase):
         self.assertEqual((ROOT / "dist" / asset).read_bytes(), (ROOT / asset).read_bytes())
         self.assertFalse((ROOT / "dist/assets/images/navier-stokes-vortex-lab.png").exists())
 
-    def test_orbital_inference_links_the_series_and_live_calculator(self):
-        slug = "orbital-inference"
-        published = json.loads((ROOT / "dist/projects.json").read_text())
-        entry = next(p for p in published["projects"] if p["slug"] == slug)
-        site = "https://rharriszzz.github.io/ai-economics/orbit/"
-        self.assertTrue(entry["browserApp"])
-        card = build.render_card(entry)
-        self.assertEqual(card.count(f'href="{site}"'), 2)
-        self.assertIn(f'class="live-link" href="{site}hardware.html"', card)
-        self.assertIn(f'href="https://github.com/rharriszzz/{slug}"', card)
-        asset = Path("assets/images/orbital-inference.svg")
-        self.assertEqual(entry["image"]["path"], asset.as_posix())
-        self.assertEqual((ROOT / "dist" / asset).read_bytes(), (ROOT / asset).read_bytes())
+    def test_orbital_archive_is_public_but_unlisted(self):
+        archive = next(p for p in self.data["projects"] if p["slug"] == "orbital-inference")
+        self.assertTrue(archive["repository"]["public"])
+        self.assertTrue(archive["repository"]["archived"])
+        self.assertFalse(archive["listed"])
+        self.assertNotIn(archive["repository"]["url"], self.page)
+        self.assertFalse((ROOT / "dist" / archive["image"]["path"]).exists())
 
-    def test_ai_economics_links_to_both_studies(self):
-        entry = next(p for p in self.data["projects"] if p["slug"] == "ai-economics")
+    def test_related_pages_require_a_label_and_public_url(self):
+        for field, value in [("url", "javascript:alert(1)"), ("label", "  ")]:
+            bad = copy.deepcopy(self.data)
+            entry = next(p for p in bad["projects"] if p["slug"] == "ai-economics")
+            entry["site"]["related"][0][field] = value
+            with self.assertRaises(ValueError):
+                build.validate(bad)
+
+    def test_ai_economics_consolidates_the_studies_and_calculator(self):
+        published = json.loads((ROOT / "dist/projects.json").read_text())
+        entry = next(p for p in published["projects"] if p["slug"] == "ai-economics")
+        self.assertEqual(self.page.count('data-project="ai-economics"'), 1)
+        self.assertFalse(entry["repository"]["archived"])
         url = "https://rharriszzz.github.io/ai-economics/"
-        self.assertEqual(entry["site"]["url"], url)
-        self.assertEqual(entry["site"]["app"]["url"], url + "capacity/")
         card = build.render_card(entry)
         self.assertIn(f'class="live-link" href="{url}capacity/"', card)
         self.assertEqual(card.count(f'href="{url}"'), 2)
+        for path in ("orbit/", "orbit/hardware.html"):
+            self.assertEqual(card.count(f'href="{url}{path}"'), 1)
+        self.assertIn('href="https://github.com/rharriszzz/ai-economics"', card)
         image = Path(entry["image"]["path"])
         self.assertEqual((ROOT / image).read_bytes(), (ROOT / "dist" / image).read_bytes())
 
