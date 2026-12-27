@@ -127,7 +127,7 @@ class SiteTests(unittest.TestCase):
         slug = "orbital-inference"
         published = json.loads((ROOT / "dist/projects.json").read_text())
         entry = next(p for p in published["projects"] if p["slug"] == slug)
-        site = f"https://rharriszzz.github.io/{slug}/"
+        site = "https://rharriszzz.github.io/ai-economics/orbit/"
         self.assertTrue(entry["browserApp"])
         card = build.render_card(entry)
         self.assertEqual(card.count(f'href="{site}"'), 2)
@@ -137,12 +137,14 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(entry["image"]["path"], asset.as_posix())
         self.assertEqual((ROOT / "dist" / asset).read_bytes(), (ROOT / asset).read_bytes())
 
-    def test_ai_economics_links_to_the_article_and_model(self):
+    def test_ai_economics_links_to_both_studies(self):
         entry = next(p for p in self.data["projects"] if p["slug"] == "ai-economics")
         url = "https://rharriszzz.github.io/ai-economics/"
         self.assertEqual(entry["site"]["url"], url)
-        self.assertEqual(entry["site"]["app"]["url"], url + "#test")
-        self.assertIn(f'href="{url}#test"', self.page)
+        self.assertEqual(entry["site"]["app"]["url"], url + "capacity/")
+        card = build.render_card(entry)
+        self.assertIn(f'class="live-link" href="{url}capacity/"', card)
+        self.assertEqual(card.count(f'href="{url}"'), 2)
         image = Path(entry["image"]["path"])
         self.assertEqual((ROOT / image).read_bytes(), (ROOT / "dist" / image).read_bytes())
 

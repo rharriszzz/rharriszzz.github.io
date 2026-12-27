@@ -45,12 +45,12 @@
       "browserApp": true,
       "description": "Could AI cost less in orbit? Five illustrated articles cover launch, cooling, workloads, hardware and mass production. Price a million satellites, compare observation orbits or explore the research behind the estimates.",
       "technology": "Python · HTML / CSS / JavaScript · SVG",
-      "note": "The calculators use illustrative prices and failure rates. The reading guide includes BibTeX and RIS downloads.",
+      "note": "The series now lives in AI Economics. The original repository keeps the December 22 edition and links to the active project.",
       "site": {
-        "url": "https://rharriszzz.github.io/orbital-inference/",
+        "url": "https://rharriszzz.github.io/ai-economics/orbit/",
         "label": "Read the series",
         "app": {
-          "url": "https://rharriszzz.github.io/orbital-inference/hardware.html",
+          "url": "https://rharriszzz.github.io/ai-economics/orbit/hardware.html",
           "label": "Try the hardware calculator"
         },
         "detail": "Articles, calculators and research guide · GitHub Pages"
@@ -59,37 +59,37 @@
         "path": "assets/images/orbital-inference.svg",
         "alt": "A computing satellite above Earth’s horizon with the solar array and radiator labeled.",
         "caption": "Concept illustration of an orbital computer",
-        "source": "https://rharriszzz.github.io/orbital-inference/orbit.svg"
+        "source": "https://rharriszzz.github.io/ai-economics/orbit/orbit.svg"
       },
       "repository": {
         "url": "https://github.com/rharriszzz/orbital-inference",
         "public": true,
         "fork": false,
         "archived": false,
-        "lastPushed": "2026-12-23",
+        "lastPushed": "2026-12-27",
         "branch": "main"
       }
     },
     {
       "slug": "ai-economics",
-      "title": "Who pays for the next AI data center?",
+      "title": "AI Economics",
       "categories": [
         "research",
         "tools"
       ],
-      "kind": "AI economics & interactive calculator",
+      "kind": "Data centers, satellites & interactive calculators",
       "browserApp": true,
-      "description": "Who earns a profit from AI, and which customers can pay for it? Test how equipment life, electricity prices and the share of a 100 MW campus sold to customers affect the break-even price.",
+      "description": "What if every suitable AI computer on Earth is booked? Compare a three-week satellite rental with the cost of waiting. Explore 27 million requests and see how long a rush lasts.",
       "technology": "Python · HTML / CSS / JavaScript · SVG",
-      "note": "The article includes a six-page PDF and 24 sources. Campus costs are illustrative.",
+      "note": "The companion article asks who can profit from AI and what a 100 MW campus must earn. Both studies include a calculator, sources and a PDF.",
       "site": {
         "url": "https://rharriszzz.github.io/ai-economics/",
-        "label": "Read the article",
+        "label": "Data center economics",
         "app": {
-          "url": "https://rharriszzz.github.io/ai-economics/#test",
-          "label": "Try the calculator"
+          "url": "https://rharriszzz.github.io/ai-economics/capacity/",
+          "label": "Explore the capacity study"
         },
-        "detail": "Article and calculator · GitHub Pages"
+        "detail": "Articles, calculators and printable editions · GitHub Pages"
       },
       "image": {
         "path": "assets/images/ai-economics.svg",
@@ -102,7 +102,7 @@
         "public": true,
         "fork": false,
         "archived": false,
-        "lastPushed": "2026-12-23",
+        "lastPushed": "2026-12-27",
         "branch": "main"
       }
     },
