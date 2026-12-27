@@ -134,7 +134,7 @@ mandatory deployment gates, so a temporary third-party outage cannot prevent a
 catalog correction from shipping.
 
 `dist/` is generated and ignored by Git. The build uses an explicit file allowlist:
-the rendered HTML, CSS, JavaScript, favicon, reviewed JSON catalog, `.nojekyll`,
+the rendered HTML, CSS, JavaScript, the SVG icon and its multi-size `favicon.ico` fallback, reviewed JSON catalog, `.nojekyll`,
 and images referenced by the catalog. It does **not** publish the checkout,
 README, audit documents, scripts, tests, `.git`, or arbitrary files in `assets/`.
 It does not fetch files from other checkouts or call GitHub during a build.

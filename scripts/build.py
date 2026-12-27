@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {"games", "tools", "research", "visualization", "craft"}
-STATIC_FILES = ("style.css", "assets/favicon.svg")
+STATIC_FILES = ("style.css", "assets/favicon.svg", "favicon.ico")
 
 
 def escape(value):
