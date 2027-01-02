@@ -132,7 +132,13 @@
       "note": "Strong 208-position candidate; physical count, exact topology, and the original chart remain independently unverified.",
       "site": {
         "url": "https://rharriszzz.github.io/beads/",
-        "detail": "Project introduction & pattern viewer · GitHub Pages"
+        "detail": "Illustrated article & pattern viewer · GitHub Pages",
+        "related": [
+          {
+            "url": "https://rharriszzz.github.io/beads/reading-the-necklace.html",
+            "label": "Reading a necklace backwards"
+          }
+        ]
       },
       "image": {
         "path": "assets/images/beads.jpg",
@@ -145,7 +151,7 @@
         "public": true,
         "fork": false,
         "archived": false,
-        "lastPushed": "2026-11-01",
+        "lastPushed": "2027-01-02",
         "branch": "master"
       }
     },

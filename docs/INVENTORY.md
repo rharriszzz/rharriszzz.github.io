@@ -20,7 +20,7 @@ records the repository's actual GitHub status.
 | ai-works | 2026-12-17 UTC | Searchable calendar of creative works and research | [Public calendar](https://rharriszzz.github.io/ai-works/) on GitHub Pages | Checked public repository metadata, README, calendar source, Pages URL and live search in Chrome. |
 | arxiv-shelf | 2026-11-01 | Original; recent; local PDF library | GitHub Pages introduction; separately hosted browser edition may require permission | README, docs/index.html, public screenshot, workflow/settings; no catalog files copied |
 | recipes | 2026-11-01 | Original; new static recipe collection | GitHub Pages recipe browser and print-friendly pages; production deployment documented | README, migration report, Pages workflow, production QA; reviewed actual homepage screenshot and reproducible Playwright capture script |
-| beads | 2026-11-01 | Original; curated pattern, geometry and photographic research; full archive retained on its research branch | https://rharriszzz.github.io/beads/ — GitHub Pages introduction and small pattern viewer; live desktop/mobile interactions verified | New README/topical docs, pinned source provenance, actual photo/R344/R345/R346 figures, separate R347 evidence epoch, standalone graph-paper code/tests, explicit publication allowlist; historical gallery retained |
+| beads | 2027-01-02 UTC | Original pattern, geometry and photographic research with the full archive on its research branch | [Beads](https://rharriszzz.github.io/beads/) and [Reading a necklace backwards](https://rharriszzz.github.io/beads/reading-the-necklace.html) on GitHub Pages | Illustrated article and PDF, original photographs, R344–R346 figures, R347 assessment, pattern viewer, graph-paper tools and historical gallery |
 | madweave | 2026-11-01 | Original; interactive JavaScript/SVG weaving app, with preserved historical material | GitHub Pages introduction, live editor, guide, and static SVG artwork export | New README, development/testing docs and improvement backlog; original SVG assets; browser-tested restoration fixes and artwork export |
 | navier-stokes-vortex-lab | 2026-12-19 UTC | Water vortex research | Illustrated summary on the research branch of GitHub | Single-ring section data, plot, research summary and public image checked |
 | navier-stokes-physical-approximation | 2026-09-10 | Original; recent numerical/physical research | No published site found; Pages disabled | README, source/config/test tree and committed baseline/reference plots; no accepted nonlinear core claimed |
@@ -203,6 +203,11 @@ conditional: 201 supported / 0 conflicting / 7 insufficient, with 1040/1040
 retained-label agreement, is not independent chart/object validation. The existing
 index photograph and all other catalog entries remain unchanged. This scoped
 follow-up is not a new full review of the other repositories.
+
+On 2027-01-02 UTC the Beads card gained a link to the illustrated account
+of recovering the pattern. The web edition was checked in Chrome on desktop
+and at 320 and 390 pixels. The published PDF and both illustrations matched
+the repository copies. The project link still opens the pattern viewer site.
 
 The MadWeave entry was updated separately on 2026-11-01 after its project site
 was deployed and exercised in Chromium. The follow-up covers the landing page,
